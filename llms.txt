@@ -16,5 +16,5 @@ Undo-Ai is a writing assistant for refining drafts in your own voice. It is not 
 - No analytics, no telemetry, no remote text processing
 - Payment handled by ExtensionPay (third-party); text is never sent to ExtensionPay
 - Free tier: 1 rewrite per day, 1,500 character limit
-- Paid tiers: $6.99/month, $69.69/year, $420 lifetime
+- Paid tiers: $4.99/month, $39.99/year, $79.99 lifetime
 - Source available under the GitHub account darkmessiah0071
